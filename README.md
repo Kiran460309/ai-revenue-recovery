@@ -10,7 +10,7 @@
 [![Test Suite](https://img.shields.io/badge/Tests-42%20Passed%20(100%25)-10b981?style=flat-square)](./tests/run_tests.js)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](./package.json)
 
----      
+---                  
 
 ## 📌 Key Metrics at a Glance
 
