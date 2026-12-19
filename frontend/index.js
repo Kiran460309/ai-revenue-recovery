@@ -7,7 +7,7 @@ const totalFailedCountEl = document.getElementById('total-failed-count');
 const totalRecoveredEl = document.getElementById('total-recovered');
 const totalRecoveredCountEl = document.getElementById('total-recovered-count');
 const recoveryRateEl = document.getElementById('recovery-rate');
-const recoveryProgressEl = document.getElementById('recovery-progress');
+const recoveryProgressEl = document.getElementById('recovery-progress'); 
 const falseStopRateEl = document.getElementById('false-stop-rate');
 const haltedMandatesCountEl = document.getElementById('halted-mandates-count');
 
